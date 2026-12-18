@@ -16,7 +16,7 @@
       card.setAttribute('aria-pressed', String(i === active));
       choices[i].setAttribute('aria-pressed', String(i === active));
     });
-    status.textContent = `${String(active + 1).padStart(2, '0')} / ${cards.length} · ${cards[active].querySelector('.people-name').textContent}`;
+    status.textContent = `${String(active + 1).padStart(2, '0')} / ${String(cards.length).padStart(2, '0')} · ${cards[active].querySelector('.people-name').textContent}`;
   }
   cards.forEach((card, i) => card.addEventListener('click', () => select(i)));
   choices.forEach((choice, i) => choice.addEventListener('click', () => select(i)));
