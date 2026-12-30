@@ -359,3 +359,36 @@
   .services-stage.is-swapping .stage-name,
   .services-stage.is-swapping .stage-go{opacity:1;transform:none}
 }
+
+/* ============================================================
+   Mining Division band — about, minerals, investors
+   ------------------------------------------------------------
+   One component in three places, linking through to the mine
+   projects page where the division's work lives.
+   ============================================================ */
+.division-band{padding-top:52px;padding-bottom:52px;background:#eef2f7}
+.division-band-inner{
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+  text-align:center;text-decoration:none;color:inherit;
+  transition:transform .25s cubic-bezier(.22,.61,.36,1)
+}
+.division-band-inner:hover{transform:translateY(-3px)}
+.division-band-inner:focus-visible{outline:2px solid #17365a;outline-offset:6px;border-radius:12px}
+.division-band-mark{display:block;width:230px;height:auto;max-width:72vw}
+.division-band .eyebrow{margin:0}
+.division-band-link{
+  position:relative;font-size:14px;color:#17365a;font-weight:600
+}
+.division-band-link::after{
+  content:"\2192";margin-left:7px;transition:transform .25s ease;display:inline-block
+}
+.division-band-inner:hover .division-band-link::after{transform:translateX(4px)}
+
+@media(max-width:560px){
+  .division-band{padding-top:40px;padding-bottom:40px}
+  .division-band-mark{width:185px}
+}
+@media(prefers-reduced-motion:reduce){
+  .division-band-inner,.division-band-link::after{transition:none}
+  .division-band-inner:hover{transform:none}
+}
